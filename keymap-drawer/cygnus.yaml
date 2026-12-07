@@ -38,10 +38,10 @@ layers:
   - {t: /, s: '?'}
   - $$mdi:apple-keyboard-shift$$
   - {t: '-', h: '$$mdi:apple-keyboard-control$$', s: _}
-  - {t: '=', h: LGUI, s: +}
+  - {t: '=', h: '$$mdi:apple-keyboard-option$$', s: +}
   - {t: '$$mdi:keyboard-space$$', h: NAVI}
   - {t: '$$mdi:keyboard-space$$', h: NUM}
-  - {t: '[', h: '$$mdi:apple-keyboard-option$$', s: '{'}
+  - {t: '[', h: RGUI, s: '{'}
   - {t: ']', h: NAVI, s: '}'}
   NUM:
   - {t: '`', s: '~'}
